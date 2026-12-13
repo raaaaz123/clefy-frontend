@@ -1,5 +1,25 @@
-{ "trailingSlash": true,
+{
+  "trailingSlash": true,
   "redirects": [
-    { "source": "/veriwrite", "destination": "/writo/", "permanent": true },
-    { "source": "/veriwrite/:path*", "destination": "/writo/:path*", "permanent": true }
-  ] }
+    {
+      "source": "/veriwrite",
+      "destination": "/writo/",
+      "permanent": true
+    },
+    {
+      "source": "/veriwrite/:path*",
+      "destination": "/writo/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/posemax",
+      "destination": "/posebee/",
+      "permanent": true
+    },
+    {
+      "source": "/posemax/:path*",
+      "destination": "/posebee/:path*",
+      "permanent": true
+    }
+  ]
+}
